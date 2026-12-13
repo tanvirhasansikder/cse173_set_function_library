@@ -1,0 +1,16 @@
+# Streamlit settings for the web app (streamlit run app.py).
+
+[theme]
+base = "light"
+primaryColor = "#2F5BD3"
+backgroundColor = "#FBFCFE"
+secondaryBackgroundColor = "#EEF2F9"
+textColor = "#1D2B53"
+
+[client]
+# Hide the developer toolbar so the demo looks clean.
+toolbarMode = "minimal"
+
+[browser]
+# No usage statistics are sent; the app works fully offline.
+gatherUsageStats = false

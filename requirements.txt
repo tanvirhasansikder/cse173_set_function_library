@@ -1,0 +1,4 @@
+# Needed ONLY for the web app:  streamlit run app.py
+# The command-line program (python main.py) and its tests use nothing
+# outside Python's standard library.
+streamlit>=1.33
