@@ -8,6 +8,8 @@ Developed for **CSE173 Discrete Mathematics**, North South University.
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue) ![CLI dependencies](https://img.shields.io/badge/CLI%20dependencies-none-brightgreen) ![Tests](https://img.shields.io/badge/tests-202%20passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
+**Project report:** [docs/CSE173_Project_Report.pdf](docs/CSE173_Project_Report.pdf)
+
 ![The set operations page of the web app](docs/images/01-set-operations.png)
 
 ---
@@ -291,6 +293,7 @@ discrete-set-toolkit/
 │   ├── test_app.py
 │   └── test_diagrams.py
 └── docs/
+    ├── CSE173_Project_Report.pdf  # Final project report
     ├── DEMO_GUIDE.md          # How to present the project
     ├── SAMPLE_OUTPUT.md       # Captured program sessions
     └── images/                # Screenshots and the architecture diagram
@@ -536,6 +539,7 @@ This shows that the tests catch these kinds of mistakes. It does not prove that 
 
 ## Further documentation
 
+- [`docs/CSE173_Project_Report.pdf`](docs/CSE173_Project_Report.pdf): the final project report, with the mathematical background, design, implementation, testing and results.
 - [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md): a timed demonstration script for the web app and the command-line program, an explanation of each module, and answers to likely examiner questions.
 - [`docs/SAMPLE_OUTPUT.md`](docs/SAMPLE_OUTPUT.md): complete command-line sessions captured from the program.
 
