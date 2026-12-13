@@ -556,7 +556,7 @@ This shows that the tests catch these kinds of mistakes. It does not prove that 
 |---|---|---|
 | Md Tanvir Hasan Sikder | 2212649042 | Design, implementation, testing, documentation |
 
-Course: CSE173 Discrete Mathematics, North South University
+Course: CSE173 Discrete Mathematics, North South University, 
 Instructor: *Dr. Mohammad Shifat-E-Rabbi [MSRb]*
 
 ## License
