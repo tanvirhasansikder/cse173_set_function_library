@@ -1,4 +1,4 @@
-""Web interface for the Discrete Set & Function Toolkit.
+"""Web interface for the Discrete Set & Function Toolkit.
 
 Run with:   streamlit run app.py
 
